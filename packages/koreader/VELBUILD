@@ -4,10 +4,10 @@ pkgname=koreader
 # two URLs are where its reMarkable archives live: .tar.xz on the nightly server,
 # .zip in GitLab CI artifacts.
 # All three plus pkgver are rewritten by scripts/bump-velbuild.sh; do not edit by hand.
-_nightly=v2026.07.2-411-g0fddd7f_2026-12-12
-_aarch64_url="https://build.koreader.rocks/download/nightly/2026.07.2-411-g0fddd7f/koreader-remarkable-aarch64-v2026.07.2-411-g0fddd7f_2026-12-12.tar.xz"
-_armv7_url="https://build.koreader.rocks/download/nightly/2026.07.2-411-g0fddd7f/koreader-remarkable-v2026.07.2-411-g0fddd7f_2026-12-12.tar.xz"
-pkgver=2026.07.2_git20261212_p411
+_nightly=v2026.07.2-432-gabc1062_2026-12-19
+_aarch64_url="https://build.koreader.rocks/download/nightly/2026.07.2-432-gabc1062/koreader-remarkable-aarch64-v2026.07.2-432-gabc1062_2026-12-19.tar.xz"
+_armv7_url="https://build.koreader.rocks/download/nightly/2026.07.2-432-gabc1062/koreader-remarkable-v2026.07.2-432-gabc1062_2026-12-19.tar.xz"
+pkgver=2026.07.2_git20261219_p432
 pkgrel=0
 upstream_author="koreader"
 category="apps"
@@ -77,10 +77,10 @@ postdeinstall() {
 	fi
 }
 
-sha512sums='bad17e61c6020b706b44efa225c6f9e3653fa2e40e6fca21bccddf61e05a82b05a7a84d76dfb67c66481bd88182ff18d83da7c105d0febb5fc14bf21c726a840
-koreader-remarkable-aarch64-v2026.07.2-411-g0fddd7f_2026-12-12.tar.xz
-3ba1d37f620bea829510b3f57db24323618d681421c3c394a142f984c970070ad4925d63e7af6922715f2e64f54a0cacf4f21700d6272c6c8eeeb22be3600161
-koreader-remarkable-v2026.07.2-411-g0fddd7f_2026-12-12.tar.xz
+sha512sums='7012fb5b4090b83b26af0a59f3aa7026d2f770a5b97b42ad5a9fd5d161f2c0eae2bfe2d426e88cd9003053083315787f1f387edab873dadaf49f050f63143a37
+koreader-remarkable-aarch64-v2026.07.2-432-gabc1062_2026-12-19.tar.xz
+a22ab912338753970b1789e0b0e4ec16177f12cb11e9c3f2701dab8ebd313eafcfbcb8589b4073b974406e6c9916b527cb390ba6edb04ec79e17cae485c8cdf5
+koreader-remarkable-v2026.07.2-432-gabc1062_2026-12-19.tar.xz
 a0a86214ea153fb07ff35ceec0848dd1703eae22de036a825efc8394e50f65e3044832f3b49cf7e45a39edc470bdf738abc36a3a78ca7df3a6e73c14eaef94a8
 COPYING-v2026.07.2
 37e4f2bcd7d7f8ddcfb89b51e60e5ffb8a86b5d6ed38233f25d88305836c18d265bc58ddfce584175a5b3261d48e5320ea3ed8e5e471baf67af43713954de858
